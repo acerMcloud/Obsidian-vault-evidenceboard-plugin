@@ -1,0 +1,9 @@
+{
+  "id": "evidence-board",
+  "name": "证据板",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "围绕主题组织 Markdown 笔记，在证据板上写作与思考。",
+  "author": "Evidence Board contributors",
+  "isDesktopOnly": true
+}
